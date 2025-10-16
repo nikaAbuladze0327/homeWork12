@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>form vald homework</title>
+  </head>
+  <body>
+    <div id="conteiner">
+      <form action="" id="register-form" method="post">
+        <input
+          type="text"
+          placeholder="username here"
+          name="username"
+          id="username-text"
+        />
+        <p class="error-text" id="error-username"></p>
+        <input
+          type="password"
+          placeholder="password here"
+          name="password"
+          id="password-text"
+        />
+        <p class="error-text" id="error-password"></p>
+        <input
+          type="password"
+          placeholder="repeat password"
+          name="passwordR"
+          id="password-repeat"
+        />
+        <p class="error-text" id="error-passwordR"></p>
+        <input
+          type="email"
+          placeholder="email here"
+          name="email"
+          id="emailText"
+        />
+        <p class="myemail" id="error-email"></p>
+        <div>
+          <input type="radio" name="gender" class="gender-radio" />
+          <label for="">Male</label>
+          <input type="radio" name="gender" class="gender-radio" />
+          <label for="">Female</label>
+          <p class="error-text" id="error-gender"></p>
+        </div>
+        <div>
+          <input type="checkbox" id="check" name="agree" />
+          <label for="check"> agree terms and condicions</label>
+          <p class="error-text" id="error-agree"></p>
+        </div>
+        <button type="submit" id="sButton">submit</button>
+      </form>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
